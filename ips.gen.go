@@ -4158,6 +4158,11 @@ func init() {
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
+		Prefix:   netip.MustParsePrefix("172.130.99.48/28"),
+		Services: []string{"copilot", "git", "web"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
 		Prefix:   netip.MustParsePrefix("172.131.0.0/16"),
 		Services: []string{"actions"},
 	}
@@ -9063,6 +9068,11 @@ func init() {
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
+		Prefix:   netip.MustParsePrefix("20.254.76.112/28"),
+		Services: []string{"copilot", "git", "web"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
 		Prefix:   netip.MustParsePrefix("20.26.156.210/32"),
 		Services: []string{"api"},
 	}
@@ -10755,6 +10765,11 @@ func init() {
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("20.64.128.0/17"),
 		Services: []string{"actions"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
+		Prefix:   netip.MustParsePrefix("20.64.190.224/28"),
+		Services: []string{"copilot", "git", "web"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
@@ -25539,7 +25554,7 @@ func init() {
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("4.149.173.80/28"),
-		Services: []string{"copilot", "git", "web"},
+		Services: []string{"copilot", "git", "packages", "web"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
@@ -25724,7 +25739,7 @@ func init() {
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("4.209.112.0/28"),
-		Services: []string{"copilot", "git", "web"},
+		Services: []string{"copilot", "git", "packages", "web"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
@@ -41995,6 +42010,11 @@ func init() {
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("74.158.128.0/17"),
 		Services: []string{"actions"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
+		Prefix:   netip.MustParsePrefix("74.158.248.0/28"),
+		Services: []string{"copilot", "git", "web"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
