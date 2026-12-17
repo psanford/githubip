@@ -4068,6 +4068,11 @@ func init() {
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
+		Prefix:   netip.MustParsePrefix("172.170.1.32/28"),
+		Services: []string{"github_enterprise_importer"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
 		Prefix:   netip.MustParsePrefix("172.170.96.144/28"),
 		Services: []string{"copilot", "git", "web"},
 	}
@@ -24808,6 +24813,11 @@ func init() {
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
+		Prefix:   netip.MustParsePrefix("40.78.161.32/28"),
+		Services: []string{"github_enterprise_importer"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
 		Prefix:   netip.MustParsePrefix("40.78.208.32/30"),
 		Services: []string{"actions"},
 	}
@@ -38423,8 +38433,13 @@ func init() {
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
+		Prefix:   netip.MustParsePrefix("9.234.105.0/28"),
+		Services: []string{"github_enterprise_importer"},
+	}
+	cidrTbl.Insert(r.Prefix, r)
+	r = IPRange{
 		Prefix:   netip.MustParsePrefix("9.234.106.48/28"),
-		Services: []string{"hooks"},
+		Services: []string{"github_enterprise_importer", "hooks"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
@@ -38434,12 +38449,12 @@ func init() {
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("9.234.98.160/28"),
-		Services: []string{"hooks"},
+		Services: []string{"github_enterprise_importer", "hooks"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
 		Prefix:   netip.MustParsePrefix("9.234.98.176/28"),
-		Services: []string{"hooks"},
+		Services: []string{"github_enterprise_importer", "hooks"},
 	}
 	cidrTbl.Insert(r.Prefix, r)
 	r = IPRange{
